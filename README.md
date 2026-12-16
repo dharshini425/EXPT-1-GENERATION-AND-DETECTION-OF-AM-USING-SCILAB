@@ -1,4 +1,4 @@
-# EXPT-1-GENERATION-AND-DETECTION-OF-AM-USING-SCILAB
+/># EXPT-1-GENERATION-AND-DETECTION-OF-AM-USING-SCILAB
 Generation and detection of Amplitude Modulation (AM) using SCILAB. This experiment demonstrates the generation of AM signals by varying the carrier amplitude according to the message signal and the recovery of the original message signal using envelope detection. Includes simulation and waveform analysis.
 # AIM: 
 To generate and detect the amplitude modulation and demodulation using 
@@ -60,11 +60,20 @@ PROCEDURE
  Save the file 
 # TABULATION
 
+<img width="1280" height="960" alt="image" src="https://github.com/user-attachments/assets/07cbac41-2ce2-42b4-a53d-7762132a4633" />
+
+
 # CALCULATION
+
+<img width="960" height="1280" alt="image" src="https://github.com/user-attachments/assets/92a28818-09dc-4124-b210-3e3a0ecd28f2" />
+
+<img width="960" height="1280" alt="image" src="https://github.com/user-attachments/assets/e6c56e92-d217-4038-b7c0-f1f9434ade2f" />
 
 # MODEL GRAPH 
 
-# RESULT
+<img width="960" height="1280" alt="image" src="https://github.com/user-attachments/assets/a4391f3c-ed1b-488f-ac3a-bca5e6ba30b6" />
 
+# RESULT
+ths the generation of AM signals by varying the carrier amplitude according to the message signal and the recovery of the original message signal using envelope  detection
 
 
